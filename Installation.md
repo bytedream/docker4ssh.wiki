@@ -15,7 +15,7 @@ $ sudo tar -xvzf docker4ssh-<version>.tar.gz -C /
 
 ## From source
 
-See the [build page](https://github.com/ByteDream/docker4ssh/wiki/Building#build) for further instructions.
+See the [build page](https://github.com/ByteDream/docker4ssh/wiki/Building#install) for further instructions.
 
 ## From AUR
 
