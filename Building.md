@@ -24,6 +24,8 @@ You can also build only specific parts, like only the server or extras:
 
 ## Optimize
 
+You need to call [build](#build) before calling this target.
+
 The build output can be optimized with the `optimize` target too. Currently it only uses `strip` on binaries to delete unnecessary symbols and data from it. Optimizing is only really useful if you plan to share the build files or have another reason for shrink the size.
 Use `make optimize` to optimize it. All macros from [build](#build) can also be used here.
 
@@ -33,6 +35,8 @@ To optimize only specific files, use one of the following targets:
 - Container only - `make optimize-container`
 
 ## Clean
+
+You need to call [build](#build) before calling this target.
 
 To clean your build directory, use the `clean` target. This simply deletes all build output. All macros from [build](#build) can also be used here.
 
@@ -45,11 +49,19 @@ Just like in build, you can clean only specific parts:
 
 ## Install
 
-See the [install page](https://github.com/ByteDream/docker4ssh/wiki/Installation#install).
+You need to call [build](#build) before calling this target.
+
+You can specify the following macros to influence the install process:
+- `DESTDIR` - `make DESTDIR=/tmp install`
+
+  This macro sets the root install location
+- `PREFIX` - `make PREFIX=/usr install`
+
+  The `PREFIX` macro sets the root directory (`DESTDIR` is used as prefix here as well) for all binaries and manual pages
 
 ## Uninstall
 
-See the [install page](https://github.com/ByteDream/docker4ssh/wiki/Installation#uninstall).
+Use the `uninstall` target to uninstall **docker4ssh** from your system.
 
 ## Run
 
