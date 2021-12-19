@@ -42,7 +42,7 @@ Port = 2222
 # path to the ssh private key. if blank, a random key will be generated
 Keyfile = "./docker4ssh.key"
 # password of the ssh private key
-Password = ""
+Passphrase = ""
 
 [database]
 # path to sqlite3 database file. there may be support for other databases in the future
