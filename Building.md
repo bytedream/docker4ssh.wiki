@@ -51,6 +51,8 @@ Just like in build, you can clean only specific parts:
 
 You need to call [build](#build) before calling this target.
 
+Call `make install` to install **docker4ssh** on your system.
+
 You can specify the following macros to influence the install process:
 - `DESTDIR` - `make DESTDIR=/tmp install`
 
