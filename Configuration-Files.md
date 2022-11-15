@@ -80,7 +80,7 @@ Username = "example"
 
 # OPTIONAL - (ssh) password. can be specified via regex or as hash.
 # to use regex, put a 'regex:' in front of it
-# if you want to specify a hash, put a 'sha1:', 'sha256:' or 'sha512:' at the begging of it
+# if you want to specify a hash, put a 'sha1:', 'sha256:' or 'sha512:' at the beginning of it
 Password = ""
 
 # OPTIONAL - the network mode. must be one of the following: 1 (off) | 2 (isolate) | 3 (host) | 4 (docker) | 5 (none)
